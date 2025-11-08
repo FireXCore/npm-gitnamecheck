@@ -1,0 +1,4 @@
+tests/
+.wordlist.txt
+.env.example
+.gitignore

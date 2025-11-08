@@ -1,0 +1,31 @@
+{
+  "name": "npm-gitnamecheck",
+  "version": "1.0.0",
+  "description": "Professional name availability checker for NPM and GitHub",
+  "main": "index.js",
+  "bin": {
+    "npm-gitnamecheck": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "vitest",
+    "lint": "echo 'Skipping ESLint for Windows'",
+    "prepare": "echo 'Skipping prepare scripts for Windows'"
+  },
+  "keywords": ["npm", "github", "name-checker", "availability", "cli"],
+  "author": "Farbod Akvan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FireXCore/npm-gitnamecheck.git"
+  },
+  "homepage": "https://firexcore.com/npm-gitnamecheck",
+  "dependencies": {},
+  "devDependencies": {
+    "vitest": "^4.0.8"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}

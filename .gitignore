@@ -1,0 +1,6 @@
+node_modules/
+free-names.json
+free-names.txt
+names-report.csv
+dist/
+.env
